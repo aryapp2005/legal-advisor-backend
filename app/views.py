@@ -996,7 +996,7 @@ def add_chat(request):
 
 
         # Configure with your API key
-        genai.configure(api_key="AIzaSyAEOeJZVmvmE92Da8iTZsRU90Ps8AYstCM")  # Replace with your actual key
+        genai.configure(api_key="")  # Replace with your actual key
 
         for m in genai.list_models():
             print(m.name, "→", m.supported_generation_methods)
